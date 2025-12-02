@@ -1,8 +1,8 @@
 <configuration>
     <appender name="ROLLING" class="ch.qos.logback.core.rolling.RollingFileAppender">
-        <file>C:\Development\logs\minimal-not-a-bot\application.log</file>
+        <file>/home/andreamboni/development/logs/minimal-not-a-bot/application.log</file>
         <rollingPolicy class="ch.qos.logback.core.rolling.TimeBasedRollingPolicy">
-            <fileNamePattern>C:\Development\logs\minimal-not-a-bot\application-%d{yyyy-MM-dd}.log</fileNamePattern>
+            <fileNamePattern>/home/andreamboni/development/logs/minimal-not-a-bot/application-%d{yyyy-MM-dd}.log</fileNamePattern>
             <maxHistory>50</maxHistory>
         </rollingPolicy>
         <encoder>

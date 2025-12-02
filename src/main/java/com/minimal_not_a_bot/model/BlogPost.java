@@ -4,10 +4,10 @@ import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Map;
 
-import org.springframework.data.annotation.Id;
-import org.springframework.data.mongodb.core.index.Indexed;
-import org.springframework.data.mongodb.core.mapping.Document;
-
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
+import jakarta.persistence.UniqueConstraint;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.EqualsAndHashCode;
@@ -21,13 +21,13 @@ import lombok.Setter;
 @AllArgsConstructor
 @Builder
 @EqualsAndHashCode
-@Document(collection = "blog-post")
+@Entity
+@Table(name="blog-post", uniqueConstraints=@UniqueConstraint(columnNames={"url"}))
 public class BlogPost {
     @Id 
     private String id;
     private String profileImage;
     private String title;
-    @Indexed(unique = true) 
     private String url;
     private String theDate;
     private LocalDateTime theDateFormatted;

@@ -3,8 +3,8 @@ spring:
     name: minimal-not-a-bot
   data:
     mongodb:
-      host: ${MINIMAL_BOT_DBURL}
-      port: 27017
+      host: localhost
+      port: 5432
       database: posts-archive
-      username: ${MINIMAL_BOT_DBUSER}
-      password: ${MINIMAL_BOT_DBPW}
+      username: andreamboni
+      password: 1234
